@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Teste Copilot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .box {
+      background: rgba(0,0,0,0.4);
+      padding: 30px 40px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    p {
+      opacity: 0.9;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      background: #00e5ff;
+      color: #000;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #1de9b6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>🚀 Copilot funcionando!</h1>
+    <p>Se você está vendo isso, o index.html está OK.</p>
+    <button onclick="testar()">Clique para testar</button>
+  </div>
+
+  <script>
+    function testar() {
+      alert("Tudo certo! HTML, CSS e JS funcionando 🎉");
+      console.log("Teste realizado com sucesso!");
+    }
+  </script>
+
+</body>
+</html>
